@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/astatine-profile-banner-github.jpg" alt="ASTATINE — understand, compare, choose" width="100%" />
+  <img src="astatine-profile-banner-github.jpg" alt="ASTATINE — understand, compare, choose" width="100%" />
 </p>
 
 <h1 align="center">Hey, I'm Ashirbad.</h1>
