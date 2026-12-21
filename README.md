@@ -17,8 +17,6 @@
 
 <p align="center">
   <a href="https://astatine.co.in">VISIT ASTATINE ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/Ashirbad-15/ASTATINE">SOURCE REPOSITORY (PRIVATE)</a>
 </p>
 
 ---
@@ -32,7 +30,10 @@
 ## Featured work
 
 ### ASTATINE
-**Understand. Compare. Choose.**
+
+<p align="center">
+  <img src="assets/astatine-showcase.svg" width="100%" alt="ASTATINE — a technology discovery platform to understand, compare, and explore hardware." />
+</p>
 
 An explain-first technology marketplace built around hardware discovery, practical specification guidance, product comparisons, and interactive exploration.
 
