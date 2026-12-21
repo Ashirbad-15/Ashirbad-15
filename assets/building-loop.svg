@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#17191f"/><stop offset="1" stop-color="#090a0d"/></linearGradient><linearGradient id="r"><stop stop-color="#76101d"/><stop offset=".5" stop-color="#e33143"/><stop offset="1" stop-color="#76101d"/></linearGradient><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1200" height="230" rx="18" fill="url(#bg)"/><rect width="1200" height="230" rx="18" fill="url(#g)"/><rect x="1" y="1" width="1198" height="228" rx="17" fill="none" stroke="#45212a"/><rect width="1200" height="4" rx="2" fill="url(#r)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="38" y="48" fill="#f1f2f4" font-size="22" font-weight="700">THE BUILDING LOOP</text><text x="38" y="73" fill="#aeb1ba" font-size="13" letter-spacing="1.5">A PRACTICAL, ITERATIVE APPROACH</text>
+<g transform="translate(38 100)"><rect width="245" height="92" rx="11" fill="#121419" stroke="#4a2630"/><text x="18" y="34" fill="#e34b5b" font-size="12" letter-spacing="2">01 / UNDERSTAND</text><text x="18" y="65" fill="#f0f1f3" font-size="19" font-weight="700">Find the real need</text></g>
+<path d="M298 146H326l-8-7m8 7-8 7" stroke="#d63b4b" fill="none" stroke-width="2"/>
+<g transform="translate(340 100)"><rect width="245" height="92" rx="11" fill="#121419" stroke="#4a2630"/><text x="18" y="34" fill="#e34b5b" font-size="12" letter-spacing="2">02 / DESIGN</text><text x="18" y="65" fill="#f0f1f3" font-size="19" font-weight="700">Shape the solution</text></g>
+<path d="M600 146H628l-8-7m8 7-8 7" stroke="#d63b4b" fill="none" stroke-width="2"/>
+<g transform="translate(642 100)"><rect width="245" height="92" rx="11" fill="#121419" stroke="#4a2630"/><text x="18" y="34" fill="#e34b5b" font-size="12" letter-spacing="2">03 / BUILD</text><text x="18" y="65" fill="#f0f1f3" font-size="19" font-weight="700">Ship useful features</text></g>
+<path d="M902 146H930l-8-7m8 7-8 7" stroke="#d63b4b" fill="none" stroke-width="2"/>
+<g transform="translate(944 100)"><rect width="218" height="92" rx="11" fill="#121419" stroke="#4a2630"/><text x="18" y="34" fill="#e34b5b" font-size="12" letter-spacing="2">04 / REFINE</text><text x="18" y="65" fill="#f0f1f3" font-size="19" font-weight="700">Test and improve</text></g>
+</g></svg>
