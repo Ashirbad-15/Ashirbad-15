@@ -27,6 +27,16 @@
   <img src="assets/focus-cards.svg" width="100%" alt="Three focus areas: Discover, Compare, and Explore, presented in dark charcoal panels with crimson accents." />
 </p>
 
+## How I approach building
+
+<p align="center">
+  <img src="assets/building-loop.svg" width="100%" alt="A four-step building loop: understand, design, build, and refine." />
+</p>
+
+I like breaking complex problems into clear steps, building practical solutions, testing the details, and improving from real feedback.
+
+---
+
 ## Featured work
 
 ### ASTATINE
@@ -36,6 +46,10 @@
 </p>
 
 An explain-first technology marketplace built around hardware discovery, practical specification guidance, product comparisons, and interactive exploration.
+
+<p align="center">
+  <img src="assets/astatine-case-study.svg" width="100%" alt="ASTATINE project snapshot describing the hardware discovery challenge, the product approach, and the intended user experience." />
+</p>
 
 <p align="center">
   <a href="https://www.astatine.co.in/products/framework-laptop-13-amd-7040">
@@ -51,6 +65,16 @@ An explain-first technology marketplace built around hardware discovery, practic
 | **Implemented** | Product catalogue and detail pages · Product comparisons · Hardware specification guidance · Ports and connectivity explorer · CAD-backed 3D viewer · Authentication and backend commerce foundations |
 | **In progress** | Customer-facing cart, checkout, and account flows |
 | **Planned** | AI product advisor · Natural-language search · LLM-powered explanations · RAG · Personalised recommendations |
+
+### Product experience
+
+- **Discover:** Browse hardware products and understand their key components.
+- **Compare:** Evaluate specifications and trade-offs side by side.
+- **Explore:** Inspect supported hardware through an interactive, CAD-backed 3D viewer.
+
+The project is being developed iteratively; upcoming AI-assisted capabilities are listed as planned rather than presented as completed.
+
+---
 
 ## Technologies
 
