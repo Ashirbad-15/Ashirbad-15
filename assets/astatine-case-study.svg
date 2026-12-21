@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#191a20"/><stop offset="1" stop-color="#090a0d"/></linearGradient><linearGradient id="r"><stop stop-color="#74101c"/><stop offset=".5" stop-color="#e33143"/><stop offset="1" stop-color="#74101c"/></linearGradient><radialGradient id="gl"><stop stop-color="#b51b30" stop-opacity=".2"/><stop offset="1" stop-color="#b51b30" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="310" rx="18" fill="url(#bg)"/><circle cx="1100" cy="100" r="250" fill="url(#gl)"/><rect x="1" y="1" width="1198" height="308" rx="17" fill="none" stroke="#45212a"/><rect width="1200" height="4" rx="2" fill="url(#r)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="36" y="48" fill="#e34b5b" font-size="13" letter-spacing="2">PROJECT SNAPSHOT / 01</text><text x="36" y="91" fill="#f4f4f5" font-size="29" font-weight="700">ASTATINE · Hardware discovery</text>
+<g transform="translate(36 120)">
+<rect width="350" height="150" rx="12" fill="#121419" stroke="#4a2630"/><text x="20" y="34" fill="#e34b5b" font-size="12" letter-spacing="2">THE CHALLENGE</text><text x="20" y="69" fill="#e8e9ec" font-size="17">Technical specifications can</text><text x="20" y="95" fill="#e8e9ec" font-size="17">be difficult to compare and</text><text x="20" y="121" fill="#e8e9ec" font-size="17">understand in context.</text></g>
+<g transform="translate(425 120)">
+<rect width="350" height="150" rx="12" fill="#121419" stroke="#4a2630"/><text x="20" y="34" fill="#e34b5b" font-size="12" letter-spacing="2">THE APPROACH</text><text x="20" y="69" fill="#e8e9ec" font-size="17">Bring product details, side-by-</text><text x="20" y="95" fill="#e8e9ec" font-size="17">side comparisons, ports, and</text><text x="20" y="121" fill="#e8e9ec" font-size="17">interactive 3D into one place.</text></g>
+<g transform="translate(814 120)">
+<rect width="350" height="150" rx="12" fill="#121419" stroke="#4a2630"/><text x="20" y="34" fill="#e34b5b" font-size="12" letter-spacing="2">THE EXPERIENCE</text><text x="20" y="69" fill="#e8e9ec" font-size="17">A more visual, explain-first</text><text x="20" y="95" fill="#e8e9ec" font-size="17">way to discover and evaluate</text><text x="20" y="121" fill="#e8e9ec" font-size="17">hardware products.</text></g>
+</g></svg>
