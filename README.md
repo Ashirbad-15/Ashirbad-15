@@ -25,22 +25,9 @@
 
 ## What I like building
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>⚫ Discover</h3>
-      Explore hardware products, components, and the details behind them.
-    </td>
-    <td width="33%" valign="top">
-      <h3>⚫ Compare</h3>
-      Make specifications and product trade-offs easier to understand.
-    </td>
-    <td width="33%" valign="top">
-      <h3>⚫ Explore</h3>
-      Bring hardware to life through interactive, CAD-backed 3D experiences.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/focus-cards.svg" width="100%" alt="Three focus areas: Discover, Compare, and Explore, presented in dark charcoal panels with crimson accents." />
+</p>
 
 ## Featured work
 
