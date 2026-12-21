@@ -27,13 +27,13 @@
   <img src="assets/focus-cards.svg" width="100%" alt="Three focus areas: Discover, Compare, and Explore, presented in dark charcoal panels with crimson accents." />
 </p>
 
-## How I approach building
-
-<p align="center">
-  <img src="assets/building-loop.svg" width="100%" alt="A four-step building loop: understand, design, build, and refine." />
-</p>
+## Building ASTATINE
 
 I like breaking complex problems into clear steps, building practical solutions, testing the details, and improving from real feedback.
+
+<p align="center">
+  <img src="assets/astatine-story.svg" width="100%" alt="ASTATINE project story combining the challenge, approach, intended experience, and four-step build loop." />
+</p>
 
 ---
 
@@ -46,10 +46,6 @@ I like breaking complex problems into clear steps, building practical solutions,
 </p>
 
 An explain-first technology marketplace built around hardware discovery, practical specification guidance, product comparisons, and interactive exploration.
-
-<p align="center">
-  <img src="assets/astatine-case-study.svg" width="100%" alt="ASTATINE project snapshot describing the hardware discovery challenge, the product approach, and the intended user experience." />
-</p>
 
 <p align="center">
   <a href="https://www.astatine.co.in/products/framework-laptop-13-amd-7040">
