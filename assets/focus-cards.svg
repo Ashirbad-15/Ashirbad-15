@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<defs>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17191e"/><stop offset="1" stop-color="#0b0c10"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#6d1018"/><stop offset=".5" stop-color="#e12b3c"/><stop offset="1" stop-color="#6d1018"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#a20f22" stop-opacity=".22"/><stop offset="1" stop-color="#a20f22" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".035" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="22" fill="#090a0d"/>
+<rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+<circle cx="1050" cy="20" r="280" fill="url(#glow)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <g transform="translate(18 18)">
+    <rect width="376" height="294" rx="16" fill="url(#panel)" stroke="#3a2026"/>
+    <rect width="376" height="4" rx="2" fill="url(#edge)"/>
+    <circle cx="38" cy="48" r="10" fill="#050608" stroke="#6d737e" stroke-width="1.5"/>
+    <text x="62" y="56" fill="#f3f4f6" font-size="27" font-weight="700">Discover</text>
+    <path d="M30 88H346" stroke="#343039"/>
+    <text x="30" y="132" fill="#b8bbc4" font-size="18">Explore hardware products,</text>
+    <text x="30" y="160" fill="#b8bbc4" font-size="18">components, and the details</text>
+    <text x="30" y="188" fill="#b8bbc4" font-size="18">behind them.</text>
+    <path d="M30 252H346" stroke="#29252b"/>
+    <text x="30" y="278" fill="#e34b5b" font-size="12" letter-spacing="2">01 / DISCOVERY</text>
+  </g>
+  <g transform="translate(412 18)">
+    <rect width="376" height="294" rx="16" fill="url(#panel)" stroke="#3a2026"/>
+    <rect width="376" height="4" rx="2" fill="url(#edge)"/>
+    <circle cx="38" cy="48" r="10" fill="#050608" stroke="#6d737e" stroke-width="1.5"/>
+    <text x="62" y="56" fill="#f3f4f6" font-size="27" font-weight="700">Compare</text>
+    <path d="M30 88H346" stroke="#343039"/>
+    <text x="30" y="132" fill="#b8bbc4" font-size="18">Make specifications and</text>
+    <text x="30" y="160" fill="#b8bbc4" font-size="18">product trade-offs easier</text>
+    <text x="30" y="188" fill="#b8bbc4" font-size="18">to understand.</text>
+    <path d="M30 252H346" stroke="#29252b"/>
+    <text x="30" y="278" fill="#e34b5b" font-size="12" letter-spacing="2">02 / CLARITY</text>
+  </g>
+  <g transform="translate(806 18)">
+    <rect width="376" height="294" rx="16" fill="url(#panel)" stroke="#3a2026"/>
+    <rect width="376" height="4" rx="2" fill="url(#edge)"/>
+    <circle cx="38" cy="48" r="10" fill="#050608" stroke="#6d737e" stroke-width="1.5"/>
+    <text x="62" y="56" fill="#f3f4f6" font-size="27" font-weight="700">Explore</text>
+    <path d="M30 88H346" stroke="#343039"/>
+    <text x="30" y="132" fill="#b8bbc4" font-size="18">Bring hardware to life</text>
+    <text x="30" y="160" fill="#b8bbc4" font-size="18">through interactive, CAD-</text>
+    <text x="30" y="188" fill="#b8bbc4" font-size="18">backed 3D experiences.</text>
+    <path d="M30 252H346" stroke="#29252b"/>
+    <text x="30" y="278" fill="#e34b5b" font-size="12" letter-spacing="2">03 / IMMERSION</text>
+  </g>
+</g>
+</svg>
